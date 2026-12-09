@@ -23,7 +23,7 @@
 | [**v0.2.2（最新）**](https://github.com/Azuuureee/opgg-zh-cn-name-fix/releases/tag/v0.2.2) | 适配 Steam ver.1.1.3 更新期间取得的游戏资源，保留此前的 971 处译文。具体兼容性以安装器校验为准。 |
 | ~~v0.2.1（旧版）~~ | ~~适用于更新前的游戏资源，2026年11月13日更新后已失效。~~ |
 
-**Windows 版本已通过实机测试，Steam Deck 尚未测试。**
+> **Windows 版本已通过实机测试，Steam Deck 尚未测试。**
 
 ## 安装方式
 
