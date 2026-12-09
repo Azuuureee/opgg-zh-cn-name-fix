@@ -1,2 +1,30 @@
-# opgg-zh-cn-name-fix
-《ONE PIECE 海洋盛宴》Steam 简体中文译名修正补丁，调整角色、地名及相关文本，提供 Windows 与 Steam Deck 安装和还原入口。
+# ONE PIECE 海洋盛宴 · 简体中文译名补丁
+
+> **免责声明**  
+> 本补丁由玩家借助 AI 制作，可能存在错译或兼容问题。游戏及相关素材的权利归各自权利人所有。
+
+本补丁为 Steam 版《ONE PIECE 海洋盛宴》修正了 **971 处简体中文文本**，涵盖角色、地名、部分菜品、建筑和相关对话，例如「佐罗 → 索隆」「山智 → 山治」「巴奇 → 巴基」。游戏内搜索请使用补丁显示的译名。
+
+## 下载与兼容性
+
+在本仓库的 **Releases → Assets** 下载对应版本的安装 ZIP。
+
+| 补丁版本 | 适用范围 |
+| --- | --- |
+| **v0.2.2（最新）** | 适配 Steam 1.1.3 更新期间取得的游戏资源，保留此前的 971 处译文。具体兼容性以安装器校验为准。 |
+| **v0.2.1（旧版）** | 适用于更新前的游戏资源。对应版本的原版游戏和已安装 v0.1 的游戏均可直接安装。 |
+
+**Windows Steam 已测试，Steam Deck 尚未实机测试。**
+
+## 安装
+
+1. 完全退出游戏，解压整个安装 ZIP，保留所有配套文件。
+2. **Windows Steam**：双击 `Install_Windows.bat`。v0.2.2 版本补丁会自动选择 Steam 默认路径安装。如果出现弹窗，说明游戏没有安装在默认目录，请手动选择包含 `OPGG.exe` 的文件夹。可在 Steam 游戏库右键游戏 → **管理 → 浏览本地文件** 找到该目录。
+3. **Steam Deck**：切换到桌面模式，打开 `Install_SteamDeck.desktop`。若无法打开，在解压目录打开 Konsole，运行 `bash Install_SteamDeck.sh`。需要手选时，选择包含 `OPGG.exe` 的文件夹。
+4. 安装后从 Steam 启动游戏，使用**简体中文**。
+
+## 还原与反馈
+
+退出游戏后，运行同一版本安装包中的 `Restore_Windows.bat` 或 `Restore_SteamDeck.desktop`。Steam Deck 也可运行 `bash Restore_SteamDeck.sh`。请保留 `OPGG_Data` 中的 `.bak` 备份。若备份丢失，可通过 Steam 的**验证游戏文件完整性**恢复官方资源。
+
+欢迎在 **Issues** 反馈安装或译名问题，请附上平台、游戏版本、补丁版本，以及报错或截图。
